@@ -1,1 +1,1 @@
-This project analyzes branch performance and marketing data to extract actionable insights for business expansion. Even with limited data, it identifies high-ROI locations and simulates marketing strategies to guide decision-making for opening new branches.
+This project analyzes branch performance and marketing data to extract actionable insights for business expansion. Even with limited data, it identifies high-ROI locations and simulates marketing strategies to guide decision-making for opening new branches..
